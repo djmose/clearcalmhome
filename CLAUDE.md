@@ -39,7 +39,7 @@ The website for **Clear Calm Home** (clearcalmhome.com), a one-woman home declut
 2. **Philosophy wording:** the "It's not about tidying" section on the home page is being rewritten by the family.
 3. **Photos:** every photo is a free Unsplash stand-in, listed in `images` in `content/site.ts`. Replace them with her own photos when possible; put files in `public/photos/` and use paths like `/photos/hero.jpg`.
    - The before/after slider currently uses **one** photo, darkened with a CSS filter (`toneBefore` in `app/page.tsx`). When a real before/after pair from the same spot exists, use both photos and remove `toneBefore`.
-   - A new homepage hero photo was being chosen. Shortlisted Unsplash IDs (use with the `unsplash()` helper):
+   - **A new homepage hero photo still needs choosing.** The current one looks a bit ordinary. The options are shown side by side in `docs/hero-photo-options-1.jpg` (current photo, then A–C) and `docs/hero-photo-options-2.jpg` (D–I). Show these to the owner, then put the chosen ID in `images.hero`. Shortlisted Unsplash IDs (use with the `unsplash()` helper):
      - A `1728649060658-8e64dccf2711` (bright period room, sash windows, dark fireplace)
      - B `1728649054288-61f332ee389b`
      - C `1721062754942-8453d9c66f97`

@@ -40,6 +40,4 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# photo option sheets (local only)
-hero-photo-options*.jpg
 .claude/settings.local.json
