@@ -1,0 +1,391 @@
+// ─────────────────────────────────────────────────────────────
+// All site text lives here. Edit words in this file without
+// touching the design. Anything in [square brackets] or marked
+// "placeholder" still needs real information from the owner.
+// ─────────────────────────────────────────────────────────────
+
+// Unsplash photos are stand-ins.
+// TODO: replace every image below with the owner's own photos.
+const unsplash = (id: string, w = 2000) =>
+  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+
+export const site = {
+  name: "Clear Calm Home",
+  domain: "clearcalmhome.com",
+  owner: "[Owner Name]",
+  location: "[Town / Area]",
+  email: "hello@clearcalmhome.com", // suggested: set up once the domain is bought
+  phone: "[Phone]",
+  // WhatsApp number in international format, digits only, e.g. "447700900123". Empty = placeholder.
+  whatsapp: "",
+  // Enquiry form delivery: a free access key from web3forms.com, made with the email enquiries should go to.
+  // Empty = demo mode (the form shows the thank-you message but nothing is sent).
+  formAccessKey: "",
+  instagram: "https://instagram.com/clearcalmhome", // suggested handle: check it's free
+  instagramHandle: "@clearcalmhome",
+  tagline: "Clear your space. Clear your mind.",
+  description:
+    "Calm, kind home decluttering in [Town / Area]. Clear your space, clear your mind, and feel at ease at home again.",
+
+  nav: [
+    { label: "Home", href: "/" },
+    { label: "About", href: "/about" },
+    { label: "Services", href: "/services" },
+    { label: "Contact", href: "/contact" },
+  ],
+  bookCta: "Book a call",
+};
+
+export const images = {
+  // TODO: replace with owner's photo
+  hero: { src: unsplash("1493809842364-78817add7ffb", 2400), alt: "A bright, airy living room with pale wooden floors and soft daylight" },
+  // TODO: replace with owner's photo
+  philosophy: { src: unsplash("1513694203232-719a280e022f", 1400), alt: "A quiet corner with a single plant, a lamp and a white chest of drawers" },
+  // TODO: replace with owner's photo
+  // Demo: same photo as "after", toned heavier. Needs a real before/after pair from the same spot.
+  before: { src: unsplash("1595526114035-0d45ed16cfbf", 2000), alt: "The bedroom before, feeling dim and heavy" },
+  // TODO: replace with owner's photo
+  after: { src: unsplash("1595526114035-0d45ed16cfbf", 2000), alt: "A calm white bedroom with clear surfaces and soft light" },
+  // TODO: replace with owner's photo
+  about: { src: unsplash("1484101403633-562f891dc89a", 1400), alt: "A simple sofa against a pale wall in a light-filled room" },
+  // TODO: replace with owner's photo
+  servicesHero: { src: unsplash("1586023492125-27b2c045efd7", 2400), alt: "A minimal room with a yellow armchair, a floor lamp and clear floor space" },
+  // TODO: replace with owner's photo
+  contact: { src: unsplash("1600210492486-724fe5c67fb0", 1400), alt: "A sunlit living space with tall windows and room to breathe" },
+};
+
+export const home = {
+  // Tip: wrap a word in *asterisks* to set it in italic.
+  hero: {
+    kicker: "Clear · Calm · Home",
+    heading: "Clear your space.\nClear your *mind.*",
+    subheading: "Gentle, personal decluttering for a home that feels lighter, and a life that feels calmer.",
+    cta: "Book a free call",
+  },
+
+  philosophy: {
+    eyebrow: "The idea",
+    heading: "It's not about *tidying.*",
+    lines: [
+      "The things around us quietly shape how we feel.",
+      "When there's less to look at, less to move and less to think about, there's more room to breathe.",
+      "Letting go of what you don't need is the first step to a calmer, clearer, lighter way of living.",
+    ],
+  },
+
+  method: {
+    eyebrow: "The method",
+    heading: "Three simple steps.",
+    intro: "No rules to memorise. No pressure. Just a kind, steady way through.",
+    steps: [
+      {
+        number: "01",
+        title: "Notice",
+        text: "We walk through your space together and talk about how it makes you feel, and how you'd like it to feel.",
+      },
+      {
+        number: "02",
+        title: "Release",
+        text: "We sort, decide and let go, kindly and at your pace. What you no longer need is donated, recycled or rehomed.",
+      },
+      {
+        number: "03",
+        title: "Reset",
+        text: "We create simple systems that suit the way you live, so the calm lasts. In the home, and in the head.",
+      },
+    ],
+  },
+
+  services: {
+    eyebrow: "Services",
+    heading: "Ways we can work together.",
+    cta: "See all services",
+  },
+
+  feel: {
+    eyebrow: "How you'll feel",
+    heading: "A home that gives back.",
+    outcomes: [
+      "Calmer, easier mornings",
+      "Knowing where things are",
+      "More room to think",
+      "Surfaces that stay clear",
+      "Coming home and exhaling",
+      "A home that feels like yours again",
+    ],
+  },
+
+  beforeAfter: {
+    eyebrow: "Before & after",
+    heading: "Same room. Different feeling.",
+    beforeLabel: "Before",
+    afterLabel: "After",
+    note: "Drag to compare. [Placeholder: real before & after photos to come.]",
+  },
+
+  testimonials: {
+    eyebrow: "Kind words",
+    heading: "From people who've made space.",
+    items: [
+      {
+        quote: "I didn't realise how heavy the house felt until it didn't any more. I sleep better, and I actually enjoy being at home.",
+        name: "[Placeholder testimonial]",
+        detail: "Whole Home Declutter",
+      },
+      {
+        quote: "Never once did I feel judged. It was calm, practical and surprisingly lovely. My kitchen has stayed clear for months.",
+        name: "[Placeholder testimonial]",
+        detail: "Single Room Reset",
+      },
+      {
+        quote: "Moving felt overwhelming until we started. We arrived in the new house with only the things we love.",
+        name: "[Placeholder testimonial]",
+        detail: "Moving & Fresh Starts",
+      },
+    ],
+  },
+
+  finalCta: {
+    heading: "Ready for a *lighter* home?",
+    text: "It starts with a relaxed, no-obligation chat about your space and how you'd like it to feel.",
+    cta: "Get in touch",
+  },
+};
+
+export const services = [
+  {
+    slug: "single-room",
+    title: "Single Room Reset",
+    short: "One room, fully cleared and calmly reset. A wardrobe, a kitchen, a spare room.",
+    price: "From £[X]",
+    image: { src: unsplash("1513694203232-719a280e022f", 1200), alt: "A pared-back room with a plant and a white chest of drawers" }, // TODO: replace with owner's photo
+    description:
+      "Perfect if one space is weighing on you more than the rest. We focus on a single room and leave it clear, calm and easy to keep that way.",
+    included: [
+      "A free call beforehand to talk it through",
+      "One focused session in your home",
+      "Sorting, decisions and letting go, at your pace",
+      "Donations and recycling taken care of",
+      "Simple storage ideas that suit how you live",
+    ],
+  },
+  {
+    slug: "whole-home",
+    title: "Whole Home Declutter",
+    short: "Room by room, a lighter home from top to bottom, over a few calm sessions.",
+    price: "From £[X]",
+    image: { src: unsplash("1493809842364-78817add7ffb", 1200), alt: "An open, light-filled living room with very few things in it" }, // TODO: replace with owner's photo
+    description:
+      "For when the whole house feels full. We work through it room by room, over as many sessions as you need, so every space feels lighter.",
+    included: [
+      "A walk-through and a gentle plan for the whole home",
+      "A series of sessions, booked around your life",
+      "Sorting, letting go and rehoming throughout",
+      "Practical systems for every room",
+      "A follow-up visit to help the calm stick",
+    ],
+  },
+  {
+    slug: "moving",
+    title: "Moving & Fresh Starts",
+    short: "Before a move, after a change, or whenever life asks for a new beginning.",
+    price: "From £[X]",
+    image: { src: unsplash("1600210492486-724fe5c67fb0", 1200), alt: "A sunny, freshly set-up living space with large windows" }, // TODO: replace with owner's photo
+    description:
+      "Moving home, downsizing, or starting a new chapter. We help you decide what comes with you, so you begin again with only what you need and love.",
+    included: [
+      "Planning around your moving date",
+      "Deciding what to keep, sell, donate or recycle",
+      "Packing support for the things that are coming",
+      "Unpacking and setting up the new space calmly",
+      "Simple routines for the fresh start",
+    ],
+  },
+];
+
+export const servicesPage = {
+  eyebrow: "Services",
+  heading: "Calm, kind help for every kind of space.",
+  intro: "Every home and every person is different. These are starting points, and we'll shape the work around you.",
+  includedLabel: "What's included",
+  process: {
+    eyebrow: "How a session works",
+    heading: "What to expect.",
+    steps: [
+      { title: "A free call", text: "A relaxed chat about your space, how it feels now and how you'd like it to feel." },
+      { title: "A gentle plan", text: "I suggest where to start, how long it might take and what it will cost. No surprises." },
+      { title: "The session", text: "We work side by side. You make the decisions; I keep things moving, kindly and without pressure." },
+      { title: "Letting go", text: "I take care of donations, recycling and rehoming, so nothing lingers by the door." },
+      { title: "The reset", text: "We set up simple systems that suit you, so your space stays clear and easy to live in." },
+    ],
+  },
+  cta: { heading: "Not sure which is right?", text: "Book a free call and we'll work it out together.", button: "Book a free call" },
+};
+
+export const about = {
+  eyebrow: "About",
+  heading: "Hello, I'm [Owner Name].",
+  intro: "I help people clear their homes, and in doing so, find a little more calm.",
+  story: [
+    "[Placeholder story] I've always noticed how a room makes me feel. A cluttered table, an overflowing cupboard, a hallway you have to squeeze past. They don't seem like much, but they add up.",
+    "[Placeholder story] A few years ago I cleared my own home, properly, for the first time. What surprised me wasn't how it looked. It was how I felt. Lighter. Clearer. More like myself.",
+    "[Placeholder story] Now I help others do the same, in [Town / Area] and nearby. Gently, without judgement, and always at your pace.",
+  ],
+  belief: {
+    heading: "Why clear space clears the mind.",
+    text: "Every object asks for a little of our attention. When we keep only what we use and love, our homes become quieter, and so do we. That's the whole idea, really.",
+  },
+  values: [
+    { title: "Kind", text: "No judgement, ever. Every home has its reasons." },
+    { title: "Calm", text: "We go at your pace. Nothing is rushed or forced." },
+    { title: "Lasting", text: "Simple systems that fit your life, so the calm stays." },
+  ],
+  cta: "Book a free call",
+};
+
+export const contact = {
+  eyebrow: "Contact",
+  heading: "Let's talk about your *space.*",
+  intro: "However feels easiest. Send a message below, drop me a note on WhatsApp, or book a call. There's no pressure, and no obligation.",
+  noCall: "Not keen on phone calls? That's completely fine. Just send a message and I'll reply in writing.",
+  replyTime: "I usually reply within [X] working days.",
+
+  // Ways to get in touch, shown beside the form.
+  channels: {
+    heading: "Other ways to reach me",
+    whatsapp: { label: "WhatsApp", text: "Send a message", prefill: "Hello! I'd love to hear more about decluttering my home." },
+    email: { label: "Email" },
+    instagram: { label: "Instagram", text: "Follow along" },
+  },
+
+  form: {
+    heading: "Send an enquiry",
+    name: "Your name",
+    email: "Email",
+    phone: "Phone (optional)",
+    preferred: "How would you like me to reply?",
+    preferredOptions: ["Email", "WhatsApp", "A phone call"],
+    space: "What would you like help with?",
+    spaceOptions: [
+      "A single room",
+      "The whole home",
+      "Moving or a fresh start",
+      "Not sure yet",
+    ],
+    message: "Tell me a little about your space",
+    messageHint: "Which rooms, how it feels now, how you'd like it to feel. As much or as little as you like.",
+    submit: "Send enquiry",
+    sending: "Sending…",
+  },
+  thanks: {
+    heading: "Thank you.",
+    text: "Your message is on its way. I'll be in touch soon, in the way you prefer.",
+  },
+  error: {
+    heading: "Sorry, that didn't send.",
+    text: "Please try again in a moment, or message me on WhatsApp or by email instead.",
+    retry: "Try again",
+  },
+};
+
+export const footer = {
+  line: "Clear your space. Clear your *mind.*",
+};
+
+// ─────────────────────────────────────────────────────────────
+// Brand board (/brand): a private page for shaping the brand.
+// Not linked from the menu and hidden from search engines.
+// ─────────────────────────────────────────────────────────────
+export const brand = {
+  intro:
+    "A working board for Clear Calm Home: the logo, the colours, the type and the words. Something to react to, circle and cross out.",
+
+  logos: [
+    {
+      id: "doorway",
+      name: "The Doorway",
+      note: "An open arch with a low sun inside. Home, light and room to breathe. The one used on the site for now.",
+    },
+    {
+      id: "letting-go",
+      name: "Letting Go",
+      note: "A simple roofline over three lines that get shorter. Less, and lighter, as you go.",
+    },
+    {
+      id: "seal",
+      name: "The Seal",
+      note: "A fine monogram stamp. Quiet and classic. Lovely on tissue paper, cards and labels.",
+    },
+  ],
+
+  palette: [
+    { name: "White", hex: "#FFFFFF", use: "Most of every page" },
+    { name: "Linen", hex: "#F7F5F2", use: "Soft sections and cards" },
+    { name: "Charcoal", hex: "#2B2B2B", use: "Text, buttons, the logo" },
+    { name: "Sage", hex: "#9AA894", use: "The one accent. Used sparingly" },
+    { name: "Deep sage", hex: "#5F6D5A", use: "Small text in the accent colour" },
+    { name: "Stone", hex: "#C9B8A3", use: "An alternative accent to try" },
+  ],
+
+  // Words that describe how the brand should feel.
+  words: [
+    "Clear", "Calm", "Light", "Space", "Breathe", "Ease", "Unhurried", "Kind",
+    "Fresh start", "Quiet", "Simple", "Enough", "Room to think", "Exhale", "Gentle", "Lighter",
+    "Settled", "Open", "Steady", "At home",
+  ],
+
+  // Lines to try in the hero, on social, on cards and on the van.
+  taglines: [
+    "Clear your space. Clear your mind.",
+    "Clear. Calm. Home.",
+    "Less to carry. More room to breathe.",
+    "Make room for calm.",
+    "A lighter home. A clearer head.",
+    "Come home to calm.",
+    "Space to breathe, at home.",
+    "The calm starts at the front door.",
+  ],
+
+  voice: {
+    is: ["Warm and grown-up", "Short sentences", "Gentle, never pushy", "Practical and reassuring", "Hopeful about what comes next"],
+    isNot: ["Clinical or medical", "Guilt-tripping about mess", "Preachy or rule-heavy", "Busy, loud or salesy", "A copy of anyone else's method"],
+  },
+
+  // Questions to answer together before the words are final.
+  questions: [
+    "How should someone feel in the first five seconds on the site?",
+    "What's the first thing you say when you arrive at a client's door?",
+    "What do clients most often say to you afterwards?",
+    "What does a calm home look like to you, in one sentence?",
+    "Which room do you love working in most, and why?",
+    "What would you never say to a client?",
+    "Who is your ideal client? Where are they in life?",
+    "What made you start doing this?",
+    "What do you want people to do with what they let go of?",
+    "If the business were a place, what would it smell and sound like?",
+  ],
+
+  // Photos to plan for, so the site feels like hers.
+  shotList: [
+    "A natural portrait of you, by a window, in soft daylight",
+    "Your hands folding, sorting or placing something",
+    "Real before & after pairs, taken from exactly the same spot",
+    "Small calm details: a clear shelf, a folded throw, light on a wall",
+    "Donation bags and boxes, ready to go to a new home",
+    "You and a client talking (with their permission)",
+  ],
+
+  // Ideas for what comes next.
+  nextSteps: [
+    "Buy clearcalmhome.com and set up hello@clearcalmhome.com",
+    "Claim @clearcalmhome on Instagram (and Facebook, Pinterest)",
+    "Choose a logo direction, then refine it",
+    "Book a short photoshoot using the shot list",
+    "Set prices and write the real About story",
+    "Add an online booking calendar for free calls",
+    "A free download, e.g. 'The 10-Minute Reset', to collect emails",
+    "Gift vouchers: a lovely present for a new home or a fresh start",
+    "A Google Business Profile, so local people find her",
+    "A short FAQ: how long it takes, what happens to things, privacy",
+  ],
+};
