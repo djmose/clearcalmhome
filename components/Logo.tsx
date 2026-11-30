@@ -58,11 +58,19 @@ export function Wordmark({ className = "" }: { className?: string }) {
 }
 
 // Horizontal lockup used in the header and footer.
-export default function Logo({ className = "" }: { className?: string }) {
+// Pass `descriptor` to show a small line of text under the name (used in the header).
+export default function Logo({ className = "", descriptor }: { className?: string; descriptor?: string }) {
   return (
     <span className={`inline-flex items-center gap-3 ${className}`}>
       <MarkDoorway className="h-8 w-auto -mt-1 shrink-0" />
-      <Wordmark className="text-[0.9rem] sm:text-[0.98rem]" />
+      <span className="flex flex-col">
+        <Wordmark className="text-[0.9rem] leading-none sm:text-[0.98rem]" />
+        {descriptor && (
+          <span className="mt-1.5 text-[0.56rem] font-light uppercase leading-none tracking-[0.3em] text-muted sm:text-[0.6rem]">
+            {descriptor}
+          </span>
+        )}
+      </span>
     </span>
   );
 }

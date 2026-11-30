@@ -24,6 +24,7 @@ export const site = {
   instagram: "https://instagram.com/clearcalmhome", // suggested handle: check it's free
   instagramHandle: "@clearcalmhome",
   tagline: "Clear your space. Clear your mind.",
+  descriptor: "Decluttering and Organising", // small line under the name in the header
   description:
     "Calm, kind home decluttering in [Town / Area]. Clear your space, clear your mind, and feel at ease at home again.",
 

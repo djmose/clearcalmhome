@@ -32,7 +32,7 @@ export default function Header() {
     >
       <div className="mx-auto flex h-[72px] max-w-6xl items-center justify-between px-6 sm:px-10">
         <Link href="/" className="text-ink" aria-label={`${site.name}, home`}>
-          <Logo />
+          <Logo descriptor={site.descriptor} />
         </Link>
 
         <nav aria-label="Main" className="hidden items-center gap-9 md:flex">
