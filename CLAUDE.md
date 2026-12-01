@@ -57,7 +57,8 @@ The website for **Clear Calm Home** (clearcalmhome.com), a one-woman home declut
 ## Hosting and deploying
 
 - Hosted on Vercel: project `clearcalmhome` in the **Casa Social** team (`casa-social1`), owned by her brother.
-- Once the code is on GitHub and connected to Vercel, **every push to the `main` branch updates the live preview automatically**. No Vercel login is needed for normal edits.
+- The code is at github.com/djmose/clearcalmhome, connected to Vercel, so **every push to the `main` branch updates the live preview automatically**. No Vercel login is needed for normal edits.
+- **The GitHub repository must stay public** for pushes from collaborators who aren't on the Vercel team (e.g. `Hanmo-cloud-hub`) to deploy. While it was private, Vercel blocked those pushes. Nothing secret belongs in this repo. If it's ever made private again, collaborators' pushes will be blocked until they're added to the Vercel team.
 - Manual deploy (only for someone logged in to that Vercel team): `npx vercel deploy --prod --scope casa-social1`.
 
 ## Going live (don't do this until asked)
