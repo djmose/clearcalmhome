@@ -9,7 +9,7 @@ import { contact, images, site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Send an enquiry, message on WhatsApp, or book a free call with ${site.name}.`,
+  description: `Send an enquiry, message on WhatsApp, or arrange a free call with ${site.name}.`,
 };
 
 function Channel({ href, icon, label, detail, external = false }: { href: string; icon: ReactNode; label: string; detail: string; external?: boolean }) {

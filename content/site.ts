@@ -14,7 +14,7 @@ export const site = {
   domain: "clearcalmhome.com",
   owner: "Hannah",
   location: "Surrey and surrounding areas",
-  email: "hello@clearcalmhome.com", // suggested: set up once the domain is bought
+  email: "hannah@clearcalmhome.com", // her chosen address; works once email is set up on the domain (see CLAUDE.md)
   phone: "07758 368258",
   // WhatsApp number in international format, digits only, e.g. "447700900123". Empty = placeholder.
   whatsapp: "",
@@ -37,7 +37,7 @@ export const site = {
     { label: "Services", href: "/services" },
     { label: "Contact", href: "/contact" },
   ],
-  bookCta: "Book a call",
+  bookCta: "Enquire now", // header button; goes to the Contact page (could become a booking calendar later)
 };
 
 export const images = {
@@ -66,7 +66,7 @@ export const home = {
     kicker: "Clear · Calm · Home",
     heading: "Clear your space.\nClear your *mind.*",
     subheading: "Gentle, personal decluttering for a home that feels lighter, and a life that feels calmer.",
-    cta: "Book a free call",
+    cta: "Arrange a free call",
   },
 
   philosophy: {
@@ -235,7 +235,7 @@ export const servicesPage = {
     ],
     note: "Every home is different, so I charge by the hour. On your free call we'll talk through roughly how long it might take, so there are no surprises.",
   },
-  cta: { heading: "Not sure which is right?", text: "Book a free call and we'll work it out together.", button: "Book a free call" },
+  cta: { heading: "Not sure which is right?", text: "Arrange a free call and we'll work it out together.", button: "Arrange a free call" },
 };
 
 export const about = {
@@ -259,13 +259,13 @@ export const about = {
     { title: "Calm", text: "We go at your pace. Nothing is rushed or forced." },
     { title: "Lasting", text: "Simple systems that fit your life, so the calm stays." },
   ],
-  cta: "Book a free call",
+  cta: "Arrange a free call",
 };
 
 export const contact = {
   eyebrow: "Contact",
   heading: "Let's talk about your *space.*",
-  intro: "However feels easiest. Send a message below, drop me a note on WhatsApp, or book a call. There's no pressure, and no obligation.",
+  intro: "However feels easiest. Send a message below, drop me a note on WhatsApp, or ask me to give you a call. There's no pressure, and no obligation.",
   noCall: "", // removed at Hannah's request; add a sentence here to show a highlighted note under the intro
   replyTime: "I usually reply within 2 working days.",
 
@@ -400,7 +400,7 @@ export const brand = {
 
   // Ideas for what comes next.
   nextSteps: [
-    "Buy clearcalmhome.com and set up hello@clearcalmhome.com",
+    "Set up email for hannah@clearcalmhome.com (domain already bought)",
     "Instagram @clearcalmspace is reserved; claim the same name on Facebook and Pinterest",
     "Choose a logo direction, then refine it",
     "Book a short photoshoot using the shot list",
