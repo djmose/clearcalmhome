@@ -15,7 +15,7 @@ export default function AboutPage() {
       <section className="pt-36 pb-24 sm:pt-44 sm:pb-32">
         <Container>
           <div className="grid gap-16 md:grid-cols-12 md:gap-10">
-            <div className="animate-fade-up md:col-span-6">
+            <div className={`animate-fade-up ${about.showPhoto ? "md:col-span-6" : "md:col-span-8"}`}>
               <Eyebrow>{about.eyebrow}</Eyebrow>
               <Heading as="h1" className="sm:text-6xl lg:text-[4.6rem]">
                 {about.heading}
@@ -27,12 +27,14 @@ export default function AboutPage() {
                 ))}
               </div>
             </div>
-            <div className="animate-fade-up md:col-span-5 md:col-start-8" style={{ animationDelay: "250ms" }}>
-              <div className="relative aspect-[3/4] w-full md:sticky md:top-28">
-                {/* TODO: replace with owner's photo (ideally a portrait of her) */}
-                <Image src={images.about.src} alt={images.about.alt} fill priority sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
+            {about.showPhoto && (
+              <div className="animate-fade-up md:col-span-5 md:col-start-8" style={{ animationDelay: "250ms" }}>
+                <div className="relative aspect-[3/4] w-full md:sticky md:top-28">
+                  {/* Hannah's portrait goes here (see about.showPhoto in content/site.ts) */}
+                  <Image src={images.about.src} alt={images.about.alt} fill priority sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
+                </div>
               </div>
-            </div>
+            )}
           </div>
         </Container>
       </section>

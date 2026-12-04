@@ -123,7 +123,7 @@ export const home = {
 
   beforeAfter: {
     eyebrow: "Before & after",
-    heading: "Same room. Different feeling.",
+    heading: "The playroom, reset.",
     beforeLabel: "Before",
     afterLabel: "After",
     note: "Drag to compare.",
@@ -239,6 +239,9 @@ export const servicesPage = {
 };
 
 export const about = {
+  // The photo beside the story is hidden until Hannah has a photo of herself.
+  // Put it in public/photos/, set images.about to it, then set showPhoto to true.
+  showPhoto: false,
   eyebrow: "About",
   heading: "Hello, I'm Hannah.",
   intro: "I help people clear their homes, and in doing so, find a little more calm.",
