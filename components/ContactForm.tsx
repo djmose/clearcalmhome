@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { contact, site } from "@/content/site";
 import { whatsappUrl } from "@/content/links";
@@ -146,6 +147,12 @@ export default function ContactForm() {
       >
         {status === "sending" ? f.sending : f.submit}
       </button>
+      <p className="-mt-4 text-[0.8rem] font-light text-muted">
+        {f.privacyNote}{" "}
+        <Link href="/privacy" className="underline decoration-line underline-offset-4 transition-colors duration-500 hover:text-ink hover:decoration-ink">
+          {f.privacyLink}
+        </Link>
+      </p>
     </form>
   );
 }

@@ -44,10 +44,11 @@ The website for **Clear Calm Home** (clearcalmhome.com), a one-woman home declut
      - `1556912167-f556f1f39fdf`: light kitchen with island and wooden stools (her second favourite)
      - `1493809842364-78817add7ffb`: the original living room with blue sofa and white TV unit
    - She prefers light, warm, lived-in-but-organised kitchens over living rooms or very busy or cool grey rooms. The older shortlist (living rooms A–I in `docs/hero-photo-options-*.jpg`) was not chosen.
-4. **WhatsApp:** put her number in `site.whatsapp`, digits only in international format (e.g. `447700900123`). Until then the button opens WhatsApp without a recipient.
+4. **WhatsApp:** done, connected to her mobile (`site.whatsapp: "447758368258"`).
 5. **Enquiry form delivery:** the form is in demo mode (it says thank you but sends nothing). Go to web3forms.com, enter the email address enquiries should go to, and paste the free access key it emails into `site.formAccessKey`. Then send a test enquiry on the live site.
 6. **Instagram:** she has reserved `@clearcalmspace` but isn't using it yet, so it's **hidden on purpose** (`site.showInstagram: false`, which removes it from the Contact page and footer). When she's ready, confirm the exact spelling of the handle, then set `showInstagram` to `true`.
 7. **Email:** `hannah@clearcalmhome.com` only works once email is set up on the domain, in her brother's Cloudflare account. Options discussed with her: free Cloudflare Email Routing (forwards to her personal inbox; replies come from her personal address) or a paid mailbox (Google Workspace, Microsoft 365 or Zoho) to send and receive as hannah@. Adding email settings does not affect the website.
+8. **Privacy notice:** `/privacy` (wording in `privacy` in `content/site.ts`), linked from the footer and from a short line under the enquiry form. It names Web3Forms (which keeps a copy of form messages for up to 3 years; she can ask them to delete one), her email provider, Vercel and WhatsApp, and says the site uses no tracking cookies. Update it if any of that changes (for example adding analytics, a booking calendar or a newsletter).
 
 ## Hosting and deploying
 

@@ -17,7 +17,7 @@ export const site = {
   email: "hannah@clearcalmhome.com", // her chosen address; works once email is set up on the domain (see CLAUDE.md)
   phone: "07758 368258",
   // WhatsApp number in international format, digits only, e.g. "447700900123". Empty = placeholder.
-  whatsapp: "",
+  whatsapp: "447758368258", // her mobile, 07758 368258
   // Enquiry form delivery: a free access key from web3forms.com, made with the email enquiries should go to.
   // Empty = demo mode (the form shows the thank-you message but nothing is sent).
   formAccessKey: "",
@@ -299,6 +299,8 @@ export const contact = {
     messageHint: "Which rooms, how it feels now, how you'd like it to feel. As much or as little as you like.",
     submit: "Send enquiry",
     sending: "Sending…",
+    privacyNote: "I'll only use your details to reply to your enquiry.",
+    privacyLink: "Privacy notice",
   },
   thanks: {
     heading: "Thank you.",
@@ -410,5 +412,73 @@ export const brand = {
     "Gift vouchers: a lovely present for a new home or a fresh start",
     "A Google Business Profile, so local people find her",
     "A short FAQ: how long it takes, what happens to things, privacy",
+  ],
+};
+
+// Privacy notice (linked from the footer). Plain-English summary of how
+// enquiry and client details are handled. Review if anything changes,
+// e.g. a booking calendar, analytics, or a newsletter is added.
+export const privacy = {
+  eyebrow: "Privacy",
+  heading: "Your privacy.",
+  updated: "Last updated: December 2026",
+  intro:
+    "This notice explains what information I collect when you get in touch or work with me, why I need it, and how I look after it. I keep things simple: I only ask for what I need to help you, and I never sell your details.",
+  sections: [
+    {
+      title: "Who I am",
+      body: [
+        "Clear Calm Home is a home decluttering and organising business run by me, Hannah, in Surrey. I'm responsible for any personal information you share with me.",
+        "If you have a question about your information, you can email me at hannah@clearcalmhome.com or call 07758 368258.",
+      ],
+    },
+    {
+      title: "What I collect",
+      body: [
+        "When you send an enquiry through this website, I receive the details you choose to give me: your name, email address, phone number (if you add one), how you'd like me to reply, what you'd like help with, and your message.",
+        "If you contact me by email, phone or WhatsApp, I'll have your contact details and whatever you tell me.",
+        "If we work together, I'll also keep your address, the dates of our sessions, notes about the work, and payment records.",
+      ],
+    },
+    {
+      title: "Why I use it",
+      body: [
+        "To reply to your enquiry, arrange a free call, plan and carry out sessions, and keep basic business and tax records. I use your details because you've asked me to help you, or because the law requires me to keep certain records.",
+        "I won't add you to a mailing list or send you marketing without asking first.",
+      ],
+    },
+    {
+      title: "Photos of your home",
+      body: [
+        "I may take before and after photos to plan the work and to show you the difference. I'll only ever share them, for example on this website, with your permission, and I'll blur or remove anything personal, such as faces, family photos, house numbers and post.",
+      ],
+    },
+    {
+      title: "Who else sees it",
+      body: [
+        "I use a small number of trusted services to run the business: Web3Forms passes enquiries from the website form to my email inbox and keeps a copy for a limited time (up to three years), my email provider stores my messages, and Vercel hosts this website. If you message me on WhatsApp, that conversation is handled by WhatsApp.",
+        "I don't share your details with anyone else unless the law requires it.",
+      ],
+    },
+    {
+      title: "How long I keep it",
+      body: [
+        "If an enquiry doesn't lead to any work, I'll delete your details within 12 months. The copy kept by the website's form service is deleted automatically after three years, and I can ask for it to be deleted sooner if you'd like.",
+        "If we work together, I keep business and payment records for six years, as HMRC requires, and then delete them.",
+      ],
+    },
+    {
+      title: "Cookies",
+      body: [
+        "This website doesn't use advertising or tracking cookies.",
+      ],
+    },
+    {
+      title: "Your rights",
+      body: [
+        "You can ask me for a copy of the information I hold about you, ask me to correct it, or ask me to delete it. Just email or call me, and I'll respond within a month.",
+        "If you're unhappy with how I've handled your information, please talk to me first. You also have the right to complain to the Information Commissioner's Office (ICO) at ico.org.uk.",
+      ],
+    },
   ],
 };

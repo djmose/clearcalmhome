@@ -62,6 +62,9 @@ export default function Footer() {
                 {item.label}
               </Link>
             ))}
+            <Link href="/privacy" className="transition-colors duration-500 hover:text-ink">
+              Privacy
+            </Link>
           </nav>
         </div>
       </div>
