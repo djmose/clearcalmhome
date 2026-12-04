@@ -44,9 +44,11 @@ export default function ContactPage() {
               {contact.heading}
             </Heading>
             <p className="mt-8 copy">{contact.intro}</p>
-            <p className="mt-6 border-l border-accent pl-5 font-serif text-[1.3rem] font-light italic leading-snug text-ink">
-              {contact.noCall}
-            </p>
+            {contact.noCall && (
+              <p className="mt-6 border-l border-accent pl-5 font-serif text-[1.3rem] font-light italic leading-snug text-ink">
+                {contact.noCall}
+              </p>
+            )}
           </div>
 
           {/* On phones the form comes straight after the intro; on desktop it sits on the right. */}

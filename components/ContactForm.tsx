@@ -12,12 +12,19 @@ const chip =
 
 type Status = "idle" | "sending" | "sent" | "error";
 
-function Chips({ name, options }: { name: string; options: string[] }) {
+function Chips({ name, options, onChange }: { name: string; options: string[]; onChange?: (value: string) => void }) {
   return (
     <div className="mt-5 flex flex-wrap gap-3">
       {options.map((opt, i) => (
         <label key={opt} className="cursor-pointer">
-          <input type="radio" name={name} value={opt} defaultChecked={i === 0} className="peer sr-only" />
+          <input
+            type="radio"
+            name={name}
+            value={opt}
+            defaultChecked={i === 0}
+            onChange={onChange ? () => onChange(opt) : undefined}
+            className="peer sr-only"
+          />
           <span className={chip}>{opt}</span>
         </label>
       ))}
@@ -28,6 +35,8 @@ function Chips({ name, options }: { name: string; options: string[] }) {
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
   const f = contact.form;
+  const [replyBy, setReplyBy] = useState(f.preferredOptions[0]);
+  const phoneNeeded = f.phoneNeededFor.includes(replyBy);
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -101,13 +110,26 @@ export default function ContactForm() {
           <input id="email" name="email" type="email" required autoComplete="email" className={field} />
         </div>
         <div>
-          <label htmlFor="phone" className={label}>{f.phone}</label>
-          <input id="phone" name="phone" type="tel" autoComplete="tel" className={field} />
+          <label htmlFor="phone" className={label}>{phoneNeeded ? f.phoneRequired : f.phone}</label>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            autoComplete="tel"
+            required={phoneNeeded}
+            aria-describedby={phoneNeeded ? "phone-needed" : undefined}
+            className={field}
+          />
+          {phoneNeeded && (
+            <p id="phone-needed" className="mt-2 text-[0.8rem] font-light text-accent-deep">
+              {f.phoneNeeded}
+            </p>
+          )}
         </div>
       </div>
       <fieldset>
         <legend className={label}>{f.preferred}</legend>
-        <Chips name="reply_by" options={f.preferredOptions} />
+        <Chips name="reply_by" options={f.preferredOptions} onChange={setReplyBy} />
       </fieldset>
       <fieldset>
         <legend className={label}>{f.space}</legend>

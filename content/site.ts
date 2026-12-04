@@ -266,8 +266,8 @@ export const contact = {
   eyebrow: "Contact",
   heading: "Let's talk about your *space.*",
   intro: "However feels easiest. Send a message below, drop me a note on WhatsApp, or book a call. There's no pressure, and no obligation.",
-  noCall: "Not keen on phone calls? That's completely fine. Just send a message and I'll reply in writing.",
-  replyTime: "I usually reply within [X] working days.",
+  noCall: "", // removed at Hannah's request; add a sentence here to show a highlighted note under the intro
+  replyTime: "I usually reply within 2 working days.",
 
   // Ways to get in touch, shown beside the form.
   channels: {
@@ -282,6 +282,10 @@ export const contact = {
     name: "Your name",
     email: "Email",
     phone: "Phone (optional)",
+    // When someone picks one of these reply options, the phone number becomes required.
+    phoneRequired: "Phone",
+    phoneNeeded: "Please add your number so I can call or message you.",
+    phoneNeededFor: ["WhatsApp", "A phone call"],
     preferred: "How would you like me to reply?",
     preferredOptions: ["Email", "WhatsApp", "A phone call"],
     space: "What would you like help with?",
