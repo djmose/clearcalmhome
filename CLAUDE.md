@@ -35,23 +35,18 @@ The website for **Clear Calm Home** (clearcalmhome.com), a one-woman home declut
 
 ## Still to do
 
-1. **Real details:** owner name, area, phone, prices, the About story, real testimonials (the current ones are placeholders).
+1. **Real details:** real testimonials (the current ones are placeholders). **Pricing:** she charges by the hour, not per job, so each service's `price` is empty (which hides it on the home page and Services page). Her rates (£40/hr weekdays, £45/hr Saturdays, 4-hour minimum session) appear once, quietly, in a "Pricing" panel at the end of "What to expect" on the Services page (`servicesPage.pricing`). She wanted it easy to find but not the first thing people see. For reference, in Nov 2026 other Surrey declutterers charged £40–£45/hr on weekdays with 3–4 hour minimums. Done: the owner's name (Hannah), her About story in her own words (keep her wording), her phone number, and the area she covers ("Surrey and surrounding areas"; she prefers not to name a specific town). She has no email address yet, so `hello@clearcalmhome.com` stays as a placeholder.
 2. **Philosophy wording:** the "It's not about tidying" section on the home page is being rewritten by the family.
 3. **Photos:** every photo is a free Unsplash stand-in, listed in `images` in `content/site.ts`. Replace them with her own photos when possible; put files in `public/photos/` and use paths like `/photos/hero.jpg`.
-   - The before/after slider currently uses **one** photo, darkened with a CSS filter (`toneBefore` in `app/page.tsx`). When a real before/after pair from the same spot exists, use both photos and remove `toneBefore`.
-   - **A new homepage hero photo still needs choosing.** The current one looks a bit ordinary. The options are shown side by side in `docs/hero-photo-options-1.jpg` (current photo, then A–C) and `docs/hero-photo-options-2.jpg` (D–I). Show these to the owner, then put the chosen ID in `images.hero`. Shortlisted Unsplash IDs (use with the `unsplash()` helper):
-     - A `1728649060658-8e64dccf2711` (bright period room, sash windows, dark fireplace)
-     - B `1728649054288-61f332ee389b`
-     - C `1721062754942-8453d9c66f97`
-     - D `1665249934445-1de680641f50` (sunlit lived-in living room)
-     - E `1627042493632-fa4d12ff3b01` (cushion and stoneware jug)
-     - F `1773098587057-eea07f18aa8b`
-     - G `1753918525893-c8f2098abd0a`
-     - H `1589816627974-0b199e9464b7`
-     - I `1581392766328-fb75f336149c`
+   - The owner wants the before/after slider to stay where it is (home page, section 6, well below the calm hero photo), not moved to its own page. Her real pairs may be dramatic, so check with her before featuring one.
+   - The before/after slider now uses **her own photos** of a family living room (`public/photos/living-room-before-v2.jpg` and `-after-v2.jpg` (renamed when re-edited, so browsers fetch the new copy)). They were cropped so the fireplace lines up, every photo of people in the room (including the children's portrait) is blurred, and all file metadata is removed. Do the same for any future pairs: blur people, strip location data. She has three more pairs (a bedroom, a garden storage box, a playroom); the storage box would also suit the slider, and the other two weren't taken from the same spot.
+   - **Homepage hero photo:** the owner chose a kitchen with a wooden island and sunny windows (Unsplash `1764526612515-6b4ab2868a6e`, in `images.hero`; free under the Unsplash License, checked 30 Nov 2026: https://unsplash.com/photos/modern-kitchen-with-island-and-dining-area-LrAvlHZtW-Y). She asked to keep two backups in case she changes her mind; they're commented out just under `hero` in `content/site.ts`:
+     - `1556912167-f556f1f39fdf`: light kitchen with island and wooden stools (her second favourite)
+     - `1493809842364-78817add7ffb`: the original living room with blue sofa and white TV unit
+   - She prefers light, warm, lived-in-but-organised kitchens over living rooms or very busy or cool grey rooms. The older shortlist (living rooms A–I in `docs/hero-photo-options-*.jpg`) was not chosen.
 4. **WhatsApp:** put her number in `site.whatsapp`, digits only in international format (e.g. `447700900123`). Until then the button opens WhatsApp without a recipient.
 5. **Enquiry form delivery:** the form is in demo mode (it says thank you but sends nothing). Go to web3forms.com, enter the email address enquiries should go to, and paste the free access key it emails into `site.formAccessKey`. Then send a test enquiry on the live site.
-6. **Instagram:** `@clearcalmhome` is a suggested handle and isn't claimed yet. Update `site.instagram` and `site.instagramHandle` if a different one is used.
+6. **Instagram:** she has reserved `@clearcalmspace` but isn't using it yet, so it's **hidden on purpose** (`site.showInstagram: false`, which removes it from the Contact page and footer). When she's ready, confirm the exact spelling of the handle, then set `showInstagram` to `true`.
 7. **Email:** `hello@clearcalmhome.com` only works once email is set up on the domain (for example Cloudflare Email Routing to forward it to a personal inbox).
 
 ## Hosting and deploying

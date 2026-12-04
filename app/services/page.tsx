@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default function ServicesPage() {
-  const { process, cta } = servicesPage;
+  const { process, pricing, cta } = servicesPage;
 
   return (
     <>
@@ -54,7 +54,7 @@ export default function ServicesPage() {
                       </li>
                     ))}
                   </ul>
-                  <p className="mt-8 font-serif text-2xl text-accent-deep">{s.price}</p>
+                  {s.price && <p className="mt-8 font-serif text-2xl text-accent-deep">{s.price}</p>}
                 </FadeIn>
               </article>
             ))}
@@ -82,6 +82,23 @@ export default function ServicesPage() {
               </FadeIn>
             ))}
           </ol>
+
+          {/* Pricing: kept quiet, after the steps */}
+          <FadeIn className="mt-20 sm:mt-24">
+            <Eyebrow>{pricing.eyebrow}</Eyebrow>
+            <dl className="mt-8 grid grid-cols-3 border-t border-line">
+              {pricing.rates.map((r) => (
+                <div key={r.label} className="flex flex-col justify-between border-b border-line py-6 pr-3 sm:py-8">
+                  <dt className="label-caps text-muted">{r.label}</dt>
+                  <dd className="mt-3 font-serif text-3xl font-light sm:text-4xl">
+                    {r.value}
+                    <span className="block font-sans text-[0.8rem] font-light text-muted sm:ml-1.5 sm:inline">{r.unit}</span>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-6 max-w-xl copy">{pricing.note}</p>
+          </FadeIn>
         </Container>
       </section>
 

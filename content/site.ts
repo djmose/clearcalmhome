@@ -12,21 +12,24 @@ const unsplash = (id: string, w = 2000) =>
 export const site = {
   name: "Clear Calm Home",
   domain: "clearcalmhome.com",
-  owner: "[Owner Name]",
-  location: "[Town / Area]",
+  owner: "Hannah",
+  location: "Surrey and surrounding areas",
   email: "hello@clearcalmhome.com", // suggested: set up once the domain is bought
-  phone: "[Phone]",
+  phone: "07758 368258",
   // WhatsApp number in international format, digits only, e.g. "447700900123". Empty = placeholder.
   whatsapp: "",
   // Enquiry form delivery: a free access key from web3forms.com, made with the email enquiries should go to.
   // Empty = demo mode (the form shows the thank-you message but nothing is sent).
   formAccessKey: "",
-  instagram: "https://instagram.com/clearcalmhome", // suggested handle: check it's free
-  instagramHandle: "@clearcalmhome",
+  // Instagram is hidden for now: the owner has reserved her handle but isn't using it yet.
+  // Set showInstagram to true to bring it back on the Contact page and in the footer.
+  showInstagram: false,
+  instagram: "https://instagram.com/clearcalmspace", // the handle she reserved (confirm exact spelling before switching on)
+  instagramHandle: "@clearcalmspace",
   tagline: "Clear your space. Clear your mind.",
   descriptor: "Decluttering and Organising", // small line under the name in the header
   description:
-    "Calm, kind home decluttering in [Town / Area]. Clear your space, clear your mind, and feel at ease at home again.",
+    "Calm, kind home decluttering and organising in Surrey. Clear your space, clear your mind, and feel at ease at home again.",
 
   nav: [
     { label: "Home", href: "/" },
@@ -39,14 +42,16 @@ export const site = {
 
 export const images = {
   // TODO: replace with owner's photo
-  hero: { src: unsplash("1493809842364-78817add7ffb", 2400), alt: "A bright, airy living room with pale wooden floors and soft daylight" },
+  hero: { src: unsplash("1764526612515-6b4ab2868a6e", 2400), alt: "A bright kitchen with a warm wooden island, white walls and big sunny windows" },
+  // Backup home page photos, kept in case we want to switch back. To use one, swap it with the `hero` line above.
+  // heroBackupKitchen: { src: unsplash("1556912167-f556f1f39fdf", 2400), alt: "A light, homely kitchen with a clear island, wooden stools and soft daylight" },
+  // heroOriginal: { src: unsplash("1493809842364-78817add7ffb", 2400), alt: "A bright, airy living room with pale wooden floors and soft daylight" },
   // TODO: replace with owner's photo
   philosophy: { src: unsplash("1513694203232-719a280e022f", 1400), alt: "A quiet corner with a single plant, a lamp and a white chest of drawers" },
-  // TODO: replace with owner's photo
-  // Demo: same photo as "after", toned heavier. Needs a real before/after pair from the same spot.
-  before: { src: unsplash("1595526114035-0d45ed16cfbf", 2000), alt: "The bedroom before, feeling dim and heavy" },
-  // TODO: replace with owner's photo
-  after: { src: unsplash("1595526114035-0d45ed16cfbf", 2000), alt: "A calm white bedroom with clear surfaces and soft light" },
+  // Hannah's own before & after (a family living room). Cropped so the fireplace lines up;
+  // photos of the family are blurred and all file metadata removed.
+  before: { src: "/photos/living-room-before-v2.jpg", alt: "A family living room before: toys, boxes and games covering the floor and shelves" },
+  after: { src: "/photos/living-room-after-v2.jpg", alt: "The same living room after: clear floor, labelled boxes and baskets, and tidy bookshelves" },
   // TODO: replace with owner's photo
   about: { src: unsplash("1484101403633-562f891dc89a", 1400), alt: "A simple sofa against a pale wall in a light-filled room" },
   // TODO: replace with owner's photo
@@ -121,7 +126,7 @@ export const home = {
     heading: "Same room. Different feeling.",
     beforeLabel: "Before",
     afterLabel: "After",
-    note: "Drag to compare. [Placeholder: real before & after photos to come.]",
+    note: "Drag to compare.",
   },
 
   testimonials: {
@@ -158,7 +163,7 @@ export const services = [
     slug: "single-room",
     title: "Single Room Reset",
     short: "One room, fully cleared and calmly reset. A wardrobe, a kitchen, a spare room.",
-    price: "From £[X]",
+    price: "", // prices hidden for now (she charges by the hour); add text here to show one again
     image: { src: unsplash("1513694203232-719a280e022f", 1200), alt: "A pared-back room with a plant and a white chest of drawers" }, // TODO: replace with owner's photo
     description:
       "Perfect if one space is weighing on you more than the rest. We focus on a single room and leave it clear, calm and easy to keep that way.",
@@ -174,7 +179,7 @@ export const services = [
     slug: "whole-home",
     title: "Whole Home Declutter",
     short: "Room by room, a lighter home from top to bottom, over a few calm sessions.",
-    price: "From £[X]",
+    price: "", // prices hidden for now (she charges by the hour); add text here to show one again
     image: { src: unsplash("1493809842364-78817add7ffb", 1200), alt: "An open, light-filled living room with very few things in it" }, // TODO: replace with owner's photo
     description:
       "For when the whole house feels full. We work through it room by room, over as many sessions as you need, so every space feels lighter.",
@@ -190,7 +195,7 @@ export const services = [
     slug: "moving",
     title: "Moving & Fresh Starts",
     short: "Before a move, after a change, or whenever life asks for a new beginning.",
-    price: "From £[X]",
+    price: "", // prices hidden for now (she charges by the hour); add text here to show one again
     image: { src: unsplash("1600210492486-724fe5c67fb0", 1200), alt: "A sunny, freshly set-up living space with large windows" }, // TODO: replace with owner's photo
     description:
       "Moving home, downsizing, or starting a new chapter. We help you decide what comes with you, so you begin again with only what you need and love.",
@@ -220,17 +225,27 @@ export const servicesPage = {
       { title: "The reset", text: "We set up simple systems that suit you, so your space stays clear and easy to live in." },
     ],
   },
+  // Shown quietly at the end of "What to expect" on the Services page.
+  pricing: {
+    eyebrow: "Pricing",
+    rates: [
+      { label: "Weekdays", value: "£40", unit: "per hour" },
+      { label: "Saturdays", value: "£45", unit: "per hour" },
+      { label: "Minimum session", value: "4", unit: "hours" },
+    ],
+    note: "Every home is different, so I charge by the hour. On your free call we'll talk through roughly how long it might take, so there are no surprises.",
+  },
   cta: { heading: "Not sure which is right?", text: "Book a free call and we'll work it out together.", button: "Book a free call" },
 };
 
 export const about = {
   eyebrow: "About",
-  heading: "Hello, I'm [Owner Name].",
+  heading: "Hello, I'm Hannah.",
   intro: "I help people clear their homes, and in doing so, find a little more calm.",
   story: [
-    "[Placeholder story] I've always noticed how a room makes me feel. A cluttered table, an overflowing cupboard, a hallway you have to squeeze past. They don't seem like much, but they add up.",
-    "[Placeholder story] A few years ago I cleared my own home, properly, for the first time. What surprised me wasn't how it looked. It was how I felt. Lighter. Clearer. More like myself.",
-    "[Placeholder story] Now I help others do the same, in [Town / Area] and nearby. Gently, without judgement, and always at your pace.",
+    "I've always noticed how a room makes me feel. A cluttered table, an overflowing cupboard, a hallway you have to squeeze past. They don't seem like much, but they add up.",
+    "I've always had a knack for keeping things tidy and organised, and I've always enjoyed helping others bring order to their spaces. For most of my work life I worked in a high-pressure role at a gas company, where my ability to stay meticulously organised was crucial. When lockdown hit it shifted my perspective on life, and I realised it was time for a change! That's when I took the leap to start my own decluttering and organising business, turning my passion for creating calm, functional spaces into a career helping you transform your home.",
+    "I've seen first hand how clutter can hold people back, bogging down brilliant minds and beautiful homes with chaos. It's overwhelming, it's stressful, and usually impossible to know where to start. So that's where I come in! Whether it's just to get you started or to transform your home, let's have a chat to see if I can help.",
   ],
   belief: {
     heading: "Why clear space clears the mind.",
@@ -379,7 +394,7 @@ export const brand = {
   // Ideas for what comes next.
   nextSteps: [
     "Buy clearcalmhome.com and set up hello@clearcalmhome.com",
-    "Claim @clearcalmhome on Instagram (and Facebook, Pinterest)",
+    "Instagram @clearcalmspace is reserved; claim the same name on Facebook and Pinterest",
     "Choose a logo direction, then refine it",
     "Book a short photoshoot using the shot list",
     "Set prices and write the real About story",

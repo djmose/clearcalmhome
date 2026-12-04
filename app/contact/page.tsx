@@ -62,7 +62,9 @@ export default function ContactPage() {
               <div className="mt-3 border-t border-ink/15">
                 <Channel href={whatsappUrl()} external icon={<WhatsAppIcon className="h-5 w-5" />} label={ch.whatsapp.label} detail={ch.whatsapp.text} />
                 <Channel href={`mailto:${site.email}`} icon={<MailIcon className="h-5 w-5" />} label={ch.email.label} detail={site.email} />
-                <Channel href={site.instagram} external icon={<InstagramIcon className="h-5 w-5" />} label={ch.instagram.label} detail={site.instagramHandle} />
+                {site.showInstagram && (
+                  <Channel href={site.instagram} external icon={<InstagramIcon className="h-5 w-5" />} label={ch.instagram.label} detail={site.instagramHandle} />
+                )}
               </div>
               <p className="mt-6 text-sm font-light text-muted">{contact.replyTime}</p>
             </div>

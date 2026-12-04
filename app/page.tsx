@@ -126,7 +126,7 @@ export default function Home() {
                     <span className="label-caps tabular-nums text-muted">0{i + 1}</span>
                   </div>
                   <p className="copy mt-3">{s.short}</p>
-                  <p className="label-caps mt-6 border-t border-line pt-4 text-accent-deep">{s.price}</p>
+                  {s.price && <p className="label-caps mt-6 border-t border-line pt-4 text-accent-deep">{s.price}</p>}
                 </Link>
               </FadeIn>
             ))}
@@ -167,13 +167,11 @@ export default function Home() {
             <Heading>{beforeAfter.heading}</Heading>
           </FadeIn>
           <FadeIn delay={150} className="mt-16">
-            {/* TODO: replace with owner's photos: same room, same spot, before and after. Then remove toneBefore. */}
             <BeforeAfter
               before={images.before}
               after={images.after}
               beforeLabel={beforeAfter.beforeLabel}
               afterLabel={beforeAfter.afterLabel}
-              toneBefore
             />
           </FadeIn>
           <p className="mt-8 text-center text-xs font-light tracking-wide text-muted">{beforeAfter.note}</p>

@@ -21,12 +21,15 @@ export default function Footer() {
               <a href={`mailto:${site.email}`} className="transition-colors duration-500 hover:text-accent-deep">
                 {site.email}
               </a>
-              <span className="text-muted">{site.phone}</span>
+              <a href={`tel:${site.phone.replace(/\s/g, "")}`} className="transition-colors duration-500 hover:text-accent-deep">
+                {site.phone}
+              </a>
               <span className="text-muted">{site.location}</span>
             </div>
           </div>
           <div className="md:col-span-3">
-            <p className="label-caps text-muted">Message &amp; follow</p>
+            {/* Says "& follow" only when a social account is switched on (site.showInstagram). */}
+            <p className="label-caps text-muted">{site.showInstagram ? "Message & follow" : "Message"}</p>
             <div className="mt-5 flex flex-col gap-2 text-sm font-light">
               <a
                 href={whatsappUrl()}
@@ -36,14 +39,16 @@ export default function Footer() {
               >
                 WhatsApp
               </a>
-              <a
-                href={site.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="transition-colors duration-500 hover:text-accent-deep"
-              >
-                Instagram {site.instagramHandle}
-              </a>
+              {site.showInstagram && (
+                <a
+                  href={site.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors duration-500 hover:text-accent-deep"
+                >
+                  Instagram {site.instagramHandle}
+                </a>
+              )}
             </div>
           </div>
         </div>
