@@ -180,7 +180,7 @@ export const services = [
     title: "Whole Home Declutter",
     short: "Room by room, a lighter home from top to bottom, over a few calm sessions.",
     price: "", // prices hidden for now (she charges by the hour); add text here to show one again
-    image: { src: unsplash("1493809842364-78817add7ffb", 1200), alt: "An open, light-filled living room with very few things in it" }, // TODO: replace with owner's photo
+    image: { src: unsplash("1772797583328-f83bc3f94f80", 1200), alt: "A warm, open-plan home with wooden shelving, plants and a cosy seating area" }, // chosen by Hannah; was the old blue-sofa living room (1493809842364-78817add7ffb)
     description:
       "For when the whole house feels full. We work through it room by room, over as many sessions as you need, so every space feels lighter.",
     included: [
