@@ -75,9 +75,9 @@ export const home = {
     // Each inner list is one paragraph (sentences are joined with a space).
     paragraphs: [
       [
-        "I won't just come in and tidy up around you.",
-        "Together, we go through your things, keep what you use and love, and let go of what isn't serving you any more.",
-        "Then we give everything a home, so keeping it tidy feels easy, not like a chore.",
+        "The things around us quietly shape how we feel.",
+        "When there's less to look at, less to move and less to think about, there's more room to breathe.",
+        "Letting go of what you don't need is the first step to a calmer, clearer, lighter way of living.",
       ],
     ],
   },
@@ -85,9 +85,10 @@ export const home = {
   method: {
     eyebrow: "The method",
     heading: "Three simple steps.",
-    // The intro beside "Three simple steps." (moved here from "The idea" section at Hannah's request).
+    // The intro beside "Three simple steps.": Hannah's own words about how she works
+    // (swapped with "The idea" paragraph in Dec 2026: the idea is the why, the method is the how).
     intro:
-      "The things around us quietly shape how we feel. When there's less to look at, less to move and less to think about, there's more room to breathe. Letting go of what you don't need is the first step to a calmer, clearer, lighter way of living.",
+      "I won't just come in and tidy up around you. Together, we go through your things, keep what you use and love, and let go of what isn't serving you any more. Then we give everything a home, so keeping it tidy feels easy, not like a chore.",
     // Saved for reuse (Hannah wants to keep it): "No rules to memorise. No pressure. Just a kind, steady way through."
     introSaved: "No rules to memorise. No pressure. Just a kind, steady way through.",
     steps: [
