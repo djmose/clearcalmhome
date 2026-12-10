@@ -149,6 +149,12 @@ export const home = {
         name: "Mary F.",
         detail: "Whole Home Declutter",
       },
+      {
+        quote:
+          "Before Hannah came, our kitchen was full of mismatched containers, overflowing cupboards and drawers. Hannah completely transformed the space—grouping items logically and introducing simple storage solutions that made everything more accessible. Now, I can see exactly what we have and plan meals with ease.",
+        name: "Liz, London",
+        detail: "Single Room Reset",
+      },
     ],
   },
 
