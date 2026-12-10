@@ -175,7 +175,8 @@ export default function Home() {
         </Container>
       </section>
 
-      {/* 7. Testimonials */}
+      {/* 7. Testimonials (hidden until real ones are added: home.testimonials.show) */}
+      {testimonials.show && (
       <section className="border-t border-line py-28 sm:py-44">
         <Container>
           <FadeIn className="max-w-2xl">
@@ -197,6 +198,7 @@ export default function Home() {
           </div>
         </Container>
       </section>
+      )}
 
       {/* 8. Final CTA */}
       <section className="bg-cream py-32 sm:py-52">

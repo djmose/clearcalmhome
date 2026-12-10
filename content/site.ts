@@ -137,6 +137,9 @@ export const home = {
   },
 
   testimonials: {
+    // Hidden until Hannah has real testimonials. Replace the items below with real
+    // quotes (name and area as the client agrees), then set show to true.
+    show: false,
     eyebrow: "Kind words",
     heading: "From people who've made space.",
     items: [
