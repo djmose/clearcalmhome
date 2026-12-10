@@ -20,7 +20,7 @@ export const site = {
   whatsapp: "447758368258", // her mobile, 07758 368258
   // Enquiry form delivery: a free access key from web3forms.com, made with the email enquiries should go to.
   // Empty = demo mode (the form shows the thank-you message but nothing is sent).
-  formAccessKey: "",
+  formAccessKey: "eea4f52b-ffc6-4ccd-a39a-7a0e34ac9111", // Web3Forms key; enquiries go to Hannah's inbox (address stored with Web3Forms, not here)
   // Instagram is hidden for now: the owner has reserved her handle but isn't using it yet.
   // Set showInstagram to true to bring it back on the Contact page and in the footer.
   showInstagram: false,
