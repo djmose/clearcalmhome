@@ -146,7 +146,7 @@ export const home = {
       {
         quote:
           "We've got three little kids and honestly, the house had just gotten away from us. Stuff in boxes everywhere, no systems, nothing had a proper home. Hannah came in and didn't judge anything — she just got stuck in, gently kept me on task, and helped us clear out a ton of stuff. She even took all the donation bags herself, which was a game-changer. She organised everything room by room, and now no matter what item we pick up, we know where it belongs! It's such a relief not to feel overwhelmed by stuff, and it genuinely feels like we have more time now to spend playing with the kids, cooking and enjoying our time together.",
-        name: "Mary F., Limerick",
+        name: "Mary F.",
         detail: "Whole Home Declutter",
       },
     ],
