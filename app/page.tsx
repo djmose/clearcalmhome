@@ -183,14 +183,25 @@ export default function Home() {
             <Eyebrow>{testimonials.eyebrow}</Eyebrow>
             <Heading>{testimonials.heading}</Heading>
           </FadeIn>
-          <div className="mt-16 grid gap-14 md:grid-cols-3 md:gap-10">
+          {/* One review sits on its own, a little wider; two or three sit side by side. */}
+          <div
+            className={`mt-16 grid gap-14 md:gap-10 ${
+              testimonials.items.length === 1 ? "max-w-3xl" : testimonials.items.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"
+            }`}
+          >
             {testimonials.items.map((t, i) => (
               <FadeIn as="article" key={i} delay={i * 180} className="border-t border-ink/15 pt-8">
                 <blockquote>
-                  <p className="font-serif text-[1.4rem] font-light italic leading-[1.45]">“{t.quote}”</p>
+                  <p
+                    className={`font-serif font-light italic leading-[1.5] ${
+                      t.quote.length > 280 ? "text-[1.2rem] sm:text-[1.3rem]" : "text-[1.4rem]"
+                    }`}
+                  >
+                    “{t.quote}”
+                  </p>
                   <footer className="mt-8">
                     <span className="block text-sm font-light text-ink">{t.name}</span>
-                    <span className="label-caps mt-2 block text-muted">{t.detail}</span>
+                    {t.detail && <span className="label-caps mt-2 block text-muted">{t.detail}</span>}
                   </footer>
                 </blockquote>
               </FadeIn>

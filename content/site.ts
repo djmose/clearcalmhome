@@ -137,26 +137,17 @@ export const home = {
   },
 
   testimonials: {
-    // Hidden until Hannah has real testimonials. Replace the items below with real
-    // quotes (name and area as the client agrees), then set show to true.
-    show: false,
+    // Real testimonials only. Each needs the client's own words and the name they agreed to.
+    // "detail" (the service) is optional. Set show to false to hide the section.
+    show: true,
     eyebrow: "Kind words",
     heading: "From people who've made space.",
     items: [
       {
-        quote: "I didn't realise how heavy the house felt until it didn't any more. I sleep better, and I actually enjoy being at home.",
-        name: "[Placeholder testimonial]",
+        quote:
+          "We've got three little kids and honestly, the house had just gotten away from us. Stuff in boxes everywhere, no systems, nothing had a proper home. Hannah came in and didn't judge anything — she just got stuck in, gently kept me on task, and helped us clear out a ton of stuff. She even took all the donation bags herself, which was a game-changer. She organised everything room by room, and now no matter what item we pick up, we know where it belongs! It's such a relief not to feel overwhelmed by stuff, and it genuinely feels like we have more time now to spend playing with the kids, cooking and enjoying our time together.",
+        name: "Mary F., Limerick",
         detail: "Whole Home Declutter",
-      },
-      {
-        quote: "Never once did I feel judged. It was calm, practical and surprisingly lovely. My kitchen has stayed clear for months.",
-        name: "[Placeholder testimonial]",
-        detail: "Single Room Reset",
-      },
-      {
-        quote: "Moving felt overwhelming until we started. We arrived in the new house with only the things we love.",
-        name: "[Placeholder testimonial]",
-        detail: "Moving & Fresh Starts",
       },
     ],
   },
