@@ -47,13 +47,10 @@ export default function Home() {
             <FadeIn className="md:col-span-6 lg:col-span-5 md:self-center">
               <Eyebrow>{philosophy.eyebrow}</Eyebrow>
               <Heading>{philosophy.heading}</Heading>
-              <div className="mt-10 space-y-5">
-                {philosophy.lines.map((line, i) => (
-                  <p
-                    key={i}
-                    className={i === 0 ? "font-serif text-[1.65rem] font-light leading-snug text-ink sm:text-[1.9rem]" : "copy max-w-md"}
-                  >
-                    {line}
+              <div className="mt-10 space-y-8">
+                {philosophy.paragraphs.map((sentences, i) => (
+                  <p key={i} className="copy max-w-md">
+                    {sentences.join(" ")}
                   </p>
                 ))}
               </div>
@@ -72,11 +69,11 @@ export default function Home() {
       <section className="bg-cream py-28 sm:py-44">
         <Container>
           <FadeIn className="grid gap-8 md:grid-cols-12 md:items-end">
-            <div className="md:col-span-7">
+            <div className="md:col-span-6">
               <Eyebrow>{method.eyebrow}</Eyebrow>
               <Heading>{method.heading}</Heading>
             </div>
-            <p className="copy max-w-sm md:col-span-4 md:col-start-9">{method.intro}</p>
+            <p className="copy max-w-md md:col-span-5 md:col-start-8">{method.intro}</p>
           </FadeIn>
           <ol className="mt-20 grid border-t border-ink/15 md:grid-cols-3">
             {method.steps.map((step, i) => (
