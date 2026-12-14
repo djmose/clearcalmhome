@@ -255,7 +255,7 @@ export const about = {
   intro: "I help people clear their homes, and in doing so, find a little more calm.",
   story: [
     "I've always noticed how a room makes me feel. A cluttered table, an overflowing cupboard, a hallway you have to squeeze past. They don't seem like much, but they add up.",
-    "I've always had a knack for keeping things tidy and organised, and I've always enjoyed helping others bring order to their spaces. For most of my work life I worked in a high-pressure role at a gas company, where my ability to stay meticulously organised was crucial. When lockdown hit it shifted my perspective on life, and I realised it was time for a change! That's when I took the leap to start my own decluttering and organising business, turning my passion for creating calm, functional spaces into a career helping you transform your home.",
+    "I've always had a knack for keeping things tidy and organised, and I've always enjoyed helping others bring order to their spaces. For most of my work life I worked in a high-pressure role at an energy company, where my ability to stay meticulously organised was crucial. When lockdown hit it shifted my perspective on life, and I realised it was time for a change! That's when I took the leap to start my own decluttering and organising business, turning my passion for creating calm, functional spaces into a career helping you transform your home.",
     "I've seen first hand how clutter can hold people back, bogging down brilliant minds and beautiful homes with chaos. It's overwhelming, it's stressful, and usually impossible to know where to start. So that's where I come in! Whether it's just to get you started or to transform your home, let's have a chat to see if I can help.",
   ],
   belief: {
