@@ -7,7 +7,7 @@ This file is read automatically by Claude Code at the start of every session. It
 The website for **Clear Calm Home** (clearcalmhome.com), a one-woman home decluttering business in the UK. It should feel premium, calm and design-led, like a quiet interiors magazine, never like a cleaning company or a cluttered small-business site.
 
 - Live preview (for showing people): https://clearcalmhome.vercel.app
-- Domain: clearcalmhome.com, bought and registered at Cloudflare. **Not connected yet, on purpose** (see "Going live").
+- Domain: clearcalmhome.com, registered at Cloudflare (her brother's account). **Live since Dec 2026**: https://clearcalmhome.com (and www.) point at Vercel; the vercel.app address still works.
 - Brand board (logo ideas, words, palette, voice): https://clearcalmhome.vercel.app/brand (hidden from search engines).
 
 ## How it's built
@@ -49,6 +49,9 @@ The website for **Clear Calm Home** (clearcalmhome.com), a one-woman home declut
 6. **Instagram:** she has reserved `@clearcalmspace` but isn't using it yet, so it's **hidden on purpose** (`site.showInstagram: false`, which removes it from the Contact page and footer). When she's ready, confirm the exact spelling of the handle, then set `showInstagram` to `true`.
 7. **Email:** done (Dec 2026). `hannah@clearcalmhome.com` is set up with free Cloudflare Email Routing (in her brother's Cloudflare account), forwarding to her personal inbox; tested and working. Replies currently come from her personal address. Upgrade path if she wants to send as hannah@: a mailbox such as Zoho Mail (free plan), Google Workspace or Microsoft 365, then turn forwarding off (they clash).
 8. **Privacy notice:** `/privacy` (wording in `privacy` in `content/site.ts`), linked from the footer and from a short line under the enquiry form. It names Web3Forms (which keeps a copy of form messages for up to 3 years; she can ask them to delete one), her email provider, Vercel and WhatsApp, and says the site uses no tracking cookies. Update it if any of that changes (for example adding analytics, a booking calendar or a newsletter).
+9. **Enquiries to Google Sheets (planned, Hannah wants to do this together "next week" from 10 Dec 2026):** chosen approach is free, not Web3Forms' paid Sheets integration. Plan: Hannah creates a Google Sheet in her own Google account; Claude writes a small Google Apps Script (`doPost` that appends a row: date, name, email, phone, reply_by, space, message) for her to paste in and deploy as a web app; the contact form then also posts each enquiry to that web-app URL (keep the Web3Forms email too; reuse the botcheck honeypot). Add a line to the privacy notice that enquiries are also kept in a private Google Sheet. She'll add her own columns (Called back?, Booked?, Notes). Meanwhile she may set up a Gmail filter to label website enquiries.
+10. **ICO data protection fee:** Hannah to do the "Do I need to pay?" check at ico.org.uk (advised within a week or two).
+11. **Going live:** done (14 Dec 2026). Checked: both addresses load over HTTPS, http redirects to https, all pages and photos load, no placeholders, email MX records intact, live test enquiry sent. Follow-ups done: www.clearcalmhome.com redirects to clearcalmhome.com (in `next.config.ts`), Cloudflare is named in the privacy notice (it forwards hannah@ emails), and `app/sitemap.ts` and `app/robots.ts` exist (the brand board is excluded). Still worth doing: add the site to Google Search Console and submit the sitemap.
 
 ## Hosting and deploying
 
@@ -57,7 +60,7 @@ The website for **Clear Calm Home** (clearcalmhome.com), a one-woman home declut
 - **The GitHub repository must stay public** for pushes from collaborators who aren't on the Vercel team (e.g. `Hanmo-cloud-hub`) to deploy. While it was private, Vercel blocked those pushes. Nothing secret belongs in this repo. If it's ever made private again, collaborators' pushes will be blocked until they're added to the Vercel team.
 - Manual deploy (only for someone logged in to that Vercel team): `npx vercel deploy --prod --scope casa-social1`.
 
-## Going live (don't do this until asked)
+## Going live (done Dec 2026)
 
 The domain is already added to the Vercel project but its DNS isn't pointed there yet. **Don't change DNS and don't remove the domain from Vercel unless the owner explicitly asks.** When it's time, add these two records in Cloudflare, both set to **DNS only** (grey cloud):
 

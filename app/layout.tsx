@@ -21,6 +21,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  // The site's main address, so search engines treat clearcalmhome.com as the one true home.
+  metadataBase: new URL(`https://${site.domain}`),
   title: {
     default: `${site.name} · ${site.tagline}`,
     template: `%s · ${site.name}`,

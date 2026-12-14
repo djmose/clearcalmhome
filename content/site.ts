@@ -464,7 +464,7 @@ export const privacy = {
     {
       title: "Who else sees it",
       body: [
-        "I use a small number of trusted services to run the business: Web3Forms passes enquiries from the website form to my email inbox and keeps a copy for a limited time (up to three years), my email provider stores my messages, and Vercel hosts this website. If you message me on WhatsApp, that conversation is handled by WhatsApp.",
+        "I use a small number of trusted services to run the business: Web3Forms passes enquiries from the website form to my email inbox and keeps a copy for a limited time (up to three years), Cloudflare passes emails sent to hannah@clearcalmhome.com on to my inbox, my email provider stores my messages, and Vercel hosts this website. If you message me on WhatsApp, that conversation is handled by WhatsApp.",
         "I don't share your details with anyone else unless the law requires it.",
       ],
     },
